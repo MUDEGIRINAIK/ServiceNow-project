@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="be116b38c3c98b505557973ed401319d" label="table" max_length="40" name="x_1641498_servic_0_table" type="collection">
+        <element label="caller" max_length="40" name="caller" type="string"/>
+        <element label="thing" max_length="40" name="thing" type="string"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+    </element>
+</database>
